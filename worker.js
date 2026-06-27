@@ -2,7 +2,7 @@ export default {
   async fetch(request) {
     const url = new URL(request.url);
     const videoId = url.searchParams.get('videoId');
-    const apiKey = 'AIzaSyBDIGTBIyaVtRax2l72uX03KEsQHUqV-TA';
+    const apiKey = 'AIzaSyDeuIpOJUr_QbndLWhXgpjfeH6NxjbMwtc';
 
     if (!videoId) {
       return new Response('Укажите videoId', { status: 400 });
